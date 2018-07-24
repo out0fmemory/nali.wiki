@@ -1,3 +1,6 @@
+> author: surfchen   
+> forked from(unreachable): http://www.surfchen.org/wiki/Nali 
+
 ### Nali 
 
 #### 说明 
